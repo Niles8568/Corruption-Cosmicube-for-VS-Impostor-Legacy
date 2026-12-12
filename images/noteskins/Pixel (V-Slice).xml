@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="Pixel (V-Slice).png">
+	<!-- Created using the Spritesheet and XML generator -->
+	<!-- https://uncertainprod.github.io/FNF-Spritesheet-XML-generator-Web -->
+	<SubTexture name="arrowLEFT00000" x="84" y="42" width="21" height="21" frameX="0" frameY="0" frameWidth="19" frameHeight="19"/>
+	<SubTexture name="arrowDOWN00000" x="42" y="0" width="21" height="21" frameX="0" frameY="0" frameWidth="19" frameHeight="19"/>
+	<SubTexture name="arrowUP00000" x="42" y="21" width="21" height="21" frameX="0" frameY="0" frameWidth="19" frameHeight="19"/>
+	<SubTexture name="arrowRIGHT00000" x="0" y="21" width="21" height="21" frameX="0" frameY="0" frameWidth="19" frameHeight="19"/>
+	<SubTexture name="purple00000" x="63" y="0" width="21" height="21" frameX="0" frameY="0" frameWidth="19" frameHeight="19"/>
+	<SubTexture name="blue00000" x="63" y="21" width="21" height="21" frameX="0" frameY="0" frameWidth="19" frameHeight="19"/>
+	<SubTexture name="green00000" x="84" y="21" width="21" height="21" frameX="0" frameY="0" frameWidth="19" frameHeight="19"/>
+	<SubTexture name="red00000" x="21" y="21" width="21" height="21" frameX="0" frameY="0" frameWidth="19" frameHeight="19"/>
+	<SubTexture name="purple hold piece0000" x="22" y="84" width="11" height="12" frameX="2" frameY="2" frameWidth="7" frameHeight="8"/>
+	<SubTexture name="purple hold end0000" x="77" y="84" width="11" height="8" frameX="2" frameY="2" frameWidth="7" frameHeight="4"/>
+	<SubTexture name="blue hold piece0000" x="33" y="84" width="11" height="12" frameX="2" frameY="2" frameWidth="7" frameHeight="8"/>
+	<SubTexture name="blue hold end0000" x="44" y="84" width="11" height="8" frameX="2" frameY="2" frameWidth="7" frameHeight="4"/>
+	<SubTexture name="green hold piece0000" x="11" y="84" width="11" height="12" frameX="2" frameY="2" frameWidth="7" frameHeight="8"/>
+	<SubTexture name="green hold end0000" x="66" y="84" width="11" height="8" frameX="2" frameY="2" frameWidth="7" frameHeight="4"/>
+	<SubTexture name="red hold piece0000" x="0" y="84" width="11" height="12" frameX="2" frameY="2" frameWidth="7" frameHeight="8"/>
+	<SubTexture name="red hold end0000" x="55" y="84" width="11" height="8" frameX="2" frameY="2" frameWidth="7" frameHeight="4"/>
+	<SubTexture name="left press10000" x="63" y="0" width="21" height="21" frameX="0" frameY="0" frameWidth="19" frameHeight="19"/>
+	<SubTexture name="left press00000" x="21" y="63" width="21" height="21" frameX="0" frameY="0" frameWidth="19" frameHeight="19"/>
+	<SubTexture name="down press00000" x="63" y="21" width="21" height="21" frameX="0" frameY="0" frameWidth="19" frameHeight="19"/>
+	<SubTexture name="down press10000" x="21" y="0" width="21" height="21" frameX="0" frameY="0" frameWidth="19" frameHeight="19"/>
+	<SubTexture name="up press00000" x="84" y="21" width="21" height="21" frameX="0" frameY="0" frameWidth="19" frameHeight="19"/>
+	<SubTexture name="up press10000" x="0" y="42" width="21" height="21" frameX="0" frameY="0" frameWidth="19" frameHeight="19"/>
+	<SubTexture name="right press00000" x="21" y="21" width="21" height="21" frameX="0" frameY="0" frameWidth="19" frameHeight="19"/>
+	<SubTexture name="right press10000" x="21" y="42" width="21" height="21" frameX="0" frameY="0" frameWidth="19" frameHeight="19"/>
+	<SubTexture name="left confirm10000" x="42" y="42" width="21" height="21" frameX="0" frameY="0" frameWidth="19" frameHeight="19"/>
+	<SubTexture name="left confirm00000" x="63" y="42" width="21" height="21" frameX="0" frameY="0" frameWidth="19" frameHeight="19"/>
+	<SubTexture name="down confirm00000" x="42" y="63" width="21" height="21" frameX="0" frameY="0" frameWidth="19" frameHeight="19"/>
+	<SubTexture name="down confirm10000" x="84" y="0" width="21" height="21" frameX="0" frameY="0" frameWidth="19" frameHeight="19"/>
+	<SubTexture name="up confirm00000" x="0" y="63" width="21" height="21" frameX="0" frameY="0" frameWidth="19" frameHeight="19"/>
+	<SubTexture name="up confirm10000" x="0" y="0" width="21" height="21" frameX="0" frameY="0" frameWidth="19" frameHeight="19"/>
+	<SubTexture name="right confirm10000" x="63" y="63" width="21" height="21" frameX="0" frameY="0" frameWidth="19" frameHeight="19"/>
+	<SubTexture name="right confirm00000" x="84" y="63" width="21" height="21" frameX="0" frameY="0" frameWidth="19" frameHeight="19"/>
+</TextureAtlas>
